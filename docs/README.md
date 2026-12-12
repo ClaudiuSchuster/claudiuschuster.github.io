@@ -67,7 +67,7 @@ metadata, including dimensions, MIME type, alt text and the
 - [`../site.webmanifest`](../site.webmanifest): GitHub-Pages-compatible install metadata using the existing root icons
 - [`../assets/social-preview.png`](../assets/social-preview.png): repository and link-preview artwork
 - [`../favicon.ico`](../favicon.ico), [`../favicon.svg`](../favicon.svg) and [`../favicon.png`](../favicon.png): stable ICO fallback, modern SVG and PNG fallback for the prismatic open-signal icon
-- [`../.github/FUNDING.yml`](../.github/FUNDING.yml): GitHub Sponsors receiver configuration
+- [Revolut funding link](../.oss-oo/FUNDING.yml) and [compatibility link](../.github/FUNDING.yml)
 - [`../README.md`](../README.md): public showcase entry point
 - [`../.github/`](../.github/): repository automation, when present
 
